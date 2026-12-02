@@ -1,1 +1,9 @@
 # Python dependencies
+fastapi
+uvicorn
+langgraph
+requests
+python-dotenv
+pydantic
+python-multipart
+google-genai

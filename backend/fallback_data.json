@@ -1,1 +1,41 @@
-#Local crop/mandi prices backup
+{
+  "mandi_prices": {
+    "tomato": {
+      "Guntur": 2850,
+      "Vijayawada": 2720,
+      "Hyderabad": 3100,
+      "Warangal": 2980
+    },
+    "chilli": {
+      "Guntur": 7200,
+      "Vijayawada": 6950,
+      "Hyderabad": 7400,
+      "Warangal": 7100
+    },
+    "rice": {
+      "Guntur": 2380,
+      "Vijayawada": 2420,
+      "Hyderabad": 2450,
+      "Warangal": 2360
+    },
+    "cotton": {
+      "Guntur": 7450,
+      "Vijayawada": 7380,
+      "Hyderabad": 7520,
+      "Warangal": 7490
+    },
+    "maize": {
+      "Guntur": 2250,
+      "Vijayawada": 2180,
+      "Hyderabad": 2310,
+      "Warangal": 2240
+    }
+  },
+  "crop_aliases": {
+    "tomato": ["tomato", "tameta", "టమాటా"],
+    "chilli": ["chilli", "chili", "mirchi", "మిర్చి", "మిరప"],
+    "rice": ["rice", "paddy", "ధాన్యం", "వరి", "धान"],
+    "cotton": ["cotton", "kapas", "పత్తి", "कपास"],
+    "maize": ["maize", "corn", "makka", "మొక్కజొన్న", "मक्का"]
+  }
+}
