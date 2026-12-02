@@ -1,0 +1,1 @@
+#Mandi, weather & profit functions
